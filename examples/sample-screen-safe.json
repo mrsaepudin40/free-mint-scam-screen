@@ -1,0 +1,33 @@
+{
+  "offer_name": "Law of the Abyss \u2014 free whitelist registration",
+  "url": "https://lawoftheabyss.com/?r=8ZCK2",
+  "source": "official_channel",
+  "score": 0,
+  "verdict": "LOOKS SAFE",
+  "hard_blockers": [],
+  "flags": [
+    {
+      "flag": "sign_message",
+      "weight": 5,
+      "reason": "Asks for a wallet signature. Blind signing can authorise a transfer; read the message before signing."
+    },
+    {
+      "flag": "contract_unknown",
+      "weight": 10,
+      "reason": "Contract verification status unknown. Check it on the explorer before connecting."
+    }
+  ],
+  "green_flags": [
+    {
+      "flag": "official_link_matches",
+      "weight": -10,
+      "reason": "Link matches the project's official channels."
+    },
+    {
+      "flag": "official_channel_source",
+      "weight": -5,
+      "reason": "Offer came from the project's official channel."
+    }
+  ],
+  "recommendation": "No red flag found in the supplied facts, but that is not a guarantee. Verify the contract on the explorer, confirm the link on the project's official channel, and still use a fresh wallet for the first interaction."
+}

@@ -1,0 +1,38 @@
+{
+  "offer_name": "MoonPepe Free Mint \u2014 5,000 spots left!",
+  "url": "https://moonpepe.xyz/claim",
+  "source": "community_post",
+  "score": 40,
+  "verdict": "CAUTION",
+  "hard_blockers": [],
+  "flags": [
+    {
+      "flag": "approve_token",
+      "weight": 25,
+      "reason": "Asks for a token approval. An unlimited approval can drain the wallet."
+    },
+    {
+      "flag": "limited_time",
+      "weight": 10,
+      "reason": "Uses countdown / urgency pressure. Pressure is a persuasion tactic, not proof of scarcity."
+    },
+    {
+      "flag": "source:community_post",
+      "weight": 5,
+      "reason": "Came from a community post, not the official channel."
+    },
+    {
+      "flag": "contract_unknown",
+      "weight": 10,
+      "reason": "Contract verification status unknown. Check it on the explorer before connecting."
+    }
+  ],
+  "green_flags": [
+    {
+      "flag": "official_link_matches",
+      "weight": -10,
+      "reason": "Link matches the project's official channels."
+    }
+  ],
+  "recommendation": "Do not connect the main wallet. If the offer is checked further, use a fresh empty wallet, read every signature before signing, never approve an unlimited spend, and verify the contract and the official link first."
+}

@@ -1,0 +1,61 @@
+{
+  "offer_name": "URGENT: Claim your 2x ETH airdrop now \u2014 Binance giveaway",
+  "url": "https://binance-airdrop-claim.net/verify",
+  "source": "dm",
+  "score": 100,
+  "verdict": "DO NOT CONNECT",
+  "hard_blockers": [
+    {
+      "flag": "enter_seed",
+      "reason": "Asks for the seed phrase. No legitimate mint ever needs it."
+    },
+    {
+      "flag": "send_funds",
+      "reason": "Asks the claimer to send funds to receive a 'free' mint."
+    }
+  ],
+  "flags": [
+    {
+      "flag": "guaranteed_profit",
+      "weight": 25,
+      "reason": "Promises guaranteed profit. No legitimate mint can guarantee profit."
+    },
+    {
+      "flag": "double_your_money",
+      "weight": 25,
+      "reason": "Promises to double money sent. A classic advance-fee scam pattern."
+    },
+    {
+      "flag": "celebrity_endorsement",
+      "weight": 15,
+      "reason": "Uses a celebrity endorsement. Endorsements in mint posts are usually faked or bought."
+    },
+    {
+      "flag": "limited_time",
+      "weight": 10,
+      "reason": "Uses countdown / urgency pressure. Pressure is a persuasion tactic, not proof of scarcity."
+    },
+    {
+      "flag": "source:dm",
+      "weight": 20,
+      "reason": "Arrived by direct message. Legitimate mints are not offered by DM."
+    },
+    {
+      "flag": "contract_unverified",
+      "weight": 20,
+      "reason": "Contract is not verified on the block explorer. Unverified mint contracts hide what they do."
+    },
+    {
+      "flag": "link_not_official",
+      "weight": 30,
+      "reason": "Link does not match the project's official channels. Impersonator links are the most common mint scam."
+    },
+    {
+      "flag": "domain_age_days<7",
+      "weight": 25,
+      "reason": "Domain is 2 days old. Mint sites younger than a week are high risk."
+    }
+  ],
+  "green_flags": [],
+  "recommendation": "Do not connect a wallet, do not sign anything, do not send funds, and do not download anything from this offer. Report and block the source."
+}
